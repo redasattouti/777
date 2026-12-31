@@ -15,7 +15,7 @@ jobs:
 
       - name: Vérifier que les 3 fichiers existent
         run: |
-          test -f index.html
+          test -f hhh.html
           test -f style.css
           test -f script.js
           
